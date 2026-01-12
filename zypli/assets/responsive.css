@@ -1,0 +1,446 @@
+/* RESPONSIVE STYLES FOR ZYPLI WEBSITE */
+
+/* GENERAL MOBILE FIRST APPROACH */
+
+/* TABLET AND SMALLER DESKTOP */
+@media (max-width: 1024px) {
+  /* Navbar adjustments */
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .navbar nav a {
+    margin-left: 20px;
+    font-size: 14px;
+  }
+
+  /* Hero section */
+  .hero-content {
+    padding: 60px 40px;
+    max-width: 500px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  /* Home services cards */
+  .home-services-cards {
+    padding: 60px 5%;
+  }
+
+  .cards-container {
+    gap: 20px;
+  }
+
+  .service-card {
+    width: 31%;
+  }
+
+  /* Importance section */
+  .importance-section {
+    padding: 50px 5%;
+  }
+
+  .importance-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .importance-card {
+    padding: 24px 20px;
+  }
+
+  /* Services page */
+  .services {
+    padding: 30px 5% 60px;
+  }
+
+  .service-row {
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+
+  .service-row img {
+    width: 40%;
+  }
+
+  .service-content {
+    width: 60%;
+  }
+
+  .service-content h3 {
+    font-size: 24px;
+  }
+
+  /* About section */
+  .focus-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .focus-card {
+    padding: 18px;
+  }
+
+  .focus-card img {
+    height: 140px;
+  }
+
+  /* Contact section */
+  .contact-section {
+    padding: 20px 5% 40px;
+  }
+
+  .contact-container {
+    padding: 40px;
+    gap: 40px;
+  }
+
+  .contact-info h2 {
+    font-size: 26px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 12px 14px;
+    margin-bottom: 16px;
+  }
+
+  .contact-form button {
+    padding: 12px 30px;
+  }
+}
+
+/* MOBILE DEVICES */
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    padding: 12px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .navbar nav a {
+    margin-left: 0;
+    margin-right: 15px;
+    font-size: 13px;
+  }
+
+  /* Main margin */
+  main {
+    margin-top: 100px;
+  }
+
+  /* Hero */
+  .hero {
+    height: 50vh;
+    min-height: 400px;
+  }
+
+  .hero-content {
+    padding: 40px 20px;
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .hero-btn {
+    padding: 10px 28px;
+    font-size: 14px;
+  }
+
+  /* Home services cards */
+  .home-services-cards {
+    padding: 40px 5%;
+  }
+
+  .home-services-cards h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .service-card {
+    width: 100%;
+  }
+
+  .service-card img {
+    height: 200px;
+  }
+
+  .card-content {
+    padding: 16px;
+  }
+
+  .card-content h3 {
+    font-size: 20px;
+  }
+
+  .card-content p {
+    font-size: 14px;
+  }
+
+  /* Importance section */
+  .importance-section {
+    padding: 40px 5%;
+    background-size: 100%;
+  }
+
+  .importance-section h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .importance-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .importance-card {
+    padding: 20px 18px;
+  }
+
+  .importance-card h3 {
+    font-size: 18px;
+  }
+
+  .importance-card p {
+    font-size: 14px;
+  }
+
+  /* Services page */
+  .services {
+    padding: 20px 5% 40px;
+  }
+
+  .services-header {
+    margin-bottom: 50px;
+  }
+
+  .services-header h2 {
+    font-size: 30px;
+  }
+
+  .service-row,
+  .service-row.reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    margin-bottom: 50px;
+  }
+
+  .service-row img,
+  .service-content {
+    width: 100%;
+  }
+
+  .service-content h3 {
+    font-size: 22px;
+  }
+
+  .service-content p {
+    font-size: 15px;
+  }
+
+  /* About section */
+  .about-section {
+    padding-bottom: 40px;
+  }
+
+  .section-title {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .focus-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .focus-card {
+    padding: 16px;
+  }
+
+  .focus-card img {
+    height: 120px;
+  }
+
+  .focus-card h3 {
+    font-size: 16px;
+  }
+
+  .focus-card p {
+    font-size: 13px;
+  }
+
+  /* Focus modal */
+  .focus-modal-content {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .focus-modal-content img {
+    height: 200px;
+  }
+
+  .focus-modal-content h3 {
+    font-size: 20px;
+  }
+
+  .focus-modal-content p {
+    font-size: 14px;
+  }
+
+  .focus-modal-close {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  /* Contact header */
+  .contact-header {
+    padding: 30px 5% 15px;
+  }
+
+  .contact-header h1 {
+    font-size: 30px;
+  }
+
+  .contact-header p {
+    font-size: 15px;
+  }
+
+  /* Contact section */
+  .contact-section {
+    padding: 15px 5% 30px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+
+  .contact-info h2 {
+    font-size: 24px;
+  }
+
+  .info-block {
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .info-block .icon {
+    font-size: 20px;
+  }
+
+  .info-block h4 {
+    font-size: 14px;
+  }
+
+  .info-block p {
+    font-size: 13px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    padding: 12px;
+    margin-bottom: 14px;
+    font-size: 14px;
+  }
+
+  .contact-form textarea {
+    min-height: 120px;
+  }
+
+  .contact-form button {
+    padding: 12px 24px;
+    font-size: 15px;
+  }
+
+  /* Contact CTA */
+  .contact-cta {
+    padding: 50px 5%;
+  }
+
+  .contact-cta h2 {
+    font-size: 28px;
+  }
+
+  .contact-cta p {
+    margin-bottom: 20px;
+  }
+
+  .contact-cta a {
+    padding: 10px 24px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 12px;
+  }
+}
+
+/* SMALL MOBILE DEVICES */
+@media (max-width: 480px) {
+  /* Further adjustments for very small screens */
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .home-services-cards h2 {
+    font-size: 24px;
+  }
+
+  .importance-section h2 {
+    font-size: 22px;
+  }
+
+  .services-header h2 {
+    font-size: 26px;
+  }
+
+  .contact-header h1 {
+    font-size: 26px;
+  }
+
+  .contact-info h2 {
+    font-size: 22px;
+  }
+}

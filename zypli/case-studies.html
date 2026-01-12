@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ZYPLI | Case Studies</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<header class="navbar">
+  <img src="assets/images/zypli.png" alt="ZYPLI Logo" class="logo">
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="iot-solutions.html">IoT Solutions</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<!-- PAGE CONTENT -->
+<main id="content">
+<section class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image: url('assets/images/windmill.jpg')">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Success Stories</h1>
+          <p>Real-world implementations showcasing the impact of our IoT solutions.</p>
+          <a href="#cases" class="hero-btn">View Cases</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="services">
+  <div class="services-header">
+    <h2>Case Studies</h2>
+    <p>Explore how ZYPLI's IoT technologies have driven innovation and efficiency across industries.</p>
+  </div>
+
+  <div class="service-row">
+    <img src="assets/images/energy.jpg" alt="Manufacturing Plant Optimization" />
+    <div class="service-content">
+      <h3>Manufacturing Plant Optimization</h3>
+      <p>Reduced energy costs by 25% through predictive maintenance and real-time monitoring in a large-scale manufacturing facility.</p>
+    </div>
+  </div>
+
+  <div class="service-row reverse">
+    <img src="assets/images/solar.jpg" alt="Smart City Lighting" />
+    <div class="service-content">
+      <h3>Smart City Lighting System</h3>
+      <p>Implemented IoT-based street lighting that adjusts based on pedestrian activity, saving 40% on energy consumption.</p>
+    </div>
+  </div>
+
+  <div class="service-row">
+    <img src="assets/images/green.jpg" alt="Agricultural IoT" />
+    <div class="service-content">
+      <h3>Agricultural IoT Monitoring</h3>
+      <p>Enhanced crop yields by 30% using soil sensors and automated irrigation systems in precision farming.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Have Any Query Section -->
+<section class="contact-cta">
+  <h2>Have Any Query?</h2>
+  <p>Connect with us to build smarter and sustainable solutions.</p>
+  <a href="contact.html">Contact Us</a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">
+    <img src="assets/images/zypli.png" alt="ZYPLI Logo" class="logo">
+    <h3>ZYPLI</h3>
+    <p>VoltKeeper Systems Pvt Ltd</p>
+    <p>India: Jaipur, Rajasthan</p>
+    <p>Netherlands: Eindhoven</p>
+    <div class="footer-social">
+      <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+  </div>
+  <div class="footer-right">
+    <h3>Quick Contact</h3>
+    <form class="footer-form">
+      <input type="text" placeholder="First Name" required>
+      <input type="text" placeholder="Last Name">
+      <input type="email" placeholder="Email" required>
+      <input type="tel" placeholder="Mobile No">
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</footer>
+
+<script>
+function animateServices() {
+  const rows = document.querySelectorAll(".service-row");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    },
+    {
+      threshold: 0.2,
+    }
+  );
+
+  rows.forEach((row) => observer.observe(row));
+}
+  document.addEventListener("DOMContentLoaded", animateServices);
+  // document.addEventListener("DOMContentLoaded", startHeroSlider);
+</script>
+</script>
+</body>
+</html>

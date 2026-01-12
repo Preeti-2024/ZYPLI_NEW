@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ZYPLI | Welcome to the Future</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<header class="navbar">
+  <img src="assets/images/zypli.png" alt="ZYPLI Logo" class="logo">
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="iot-solutions.html">IoT Solutions</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<!-- PAGE CONTENT -->
+<main id="content">
+<section class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image: url('assets/images/solar.jpg')">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Our IoT Services</h1>
+          <p>Comprehensive IoT solutions tailored for energy management, industrial automation, and smart cities.</p>
+          <a href="#services" class="hero-btn">Explore Services</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="services">
+  <div class="services-header">
+    <h2>Our IoT Services</h2>
+    <p>
+      ZYPLI delivers intelligent, scalable, and secure IoT solutions designed
+      for energy, industry, and sustainability.
+    </p>
+  </div>
+
+  <!-- 1 -->
+  <div class="service-row">
+    <img
+      src="assets/images/energy.jpg"
+      alt="Smart Energy Monitoring"
+    />
+    <div class="service-content">
+      <h3>Smart Energy Monitoring</h3>
+      <p>
+        Real-time monitoring of energy consumption with analytics to optimize
+        efficiency and reduce operational costs.
+      </p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="service-row reverse">
+    <img src="assets/images/green.jpg" alt="IoT Dashboard" />
+    <div class="service-content">
+      <h3>IoT Dashboard & Reporting</h3>
+      <p>
+        Interactive dashboards providing actionable insights, reports, and
+        real-time system visibility.
+      </p>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="service-row">
+    <img src="assets/images/solar.jpg" alt="Predictive Maintenance" />
+    <div class="service-content">
+      <h3>Predictive Maintenance (IoT Analytics)</h3>
+      <p>
+        AI-driven analytics to detect failures early, reduce downtime, and
+        extend asset lifespan.
+      </p>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="service-row reverse">
+    <img src="assets/images/windmill.jpg" alt="Industrial IoT" />
+    <div class="service-content">
+      <h3>Industrial IoT Integration</h3>
+      <p>
+        Seamless integration of IoT devices into industrial environments for
+        automation and efficiency.
+      </p>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="service-row">
+    <img src="assets/images/solar.jpg" alt="Carbon & Sustainability" />
+    <div class="service-content">
+      <h3>Carbon & Sustainability Support</h3>
+      <p>
+        Monitor emissions, track sustainability goals, and meet regulatory
+        compliance standards.
+      </p>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="service-row reverse">
+    <img src="assets/images/green.jpg" alt="Asset Tracking" />
+    <div class="service-content">
+      <h3>Long-Range Asset Tracking (LoRa + GPS)</h3>
+      <p>
+        Track assets over long distances with low power consumption using LoRa
+        and GPS technologies.
+      </p>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="service-row">
+    <img src="assets/images/energy.jpg" alt="Emergency Safety" />
+    <div class="service-content">
+      <h3>Emergency & Safety Systems (LoRa SOS)</h3>
+      <p>
+        Reliable safety solutions with instant alerts for emergencies in remote
+        locations.
+      </p>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="service-row reverse">
+    <img src="assets/images/green.jpg" alt="Custom LoRa Devices" />
+    <div class="service-content">
+      <h3>Custom LoRa Device Development</h3>
+      <p>End-to-end design and development of custom LoRa-based IoT devices.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Have Any Query Section -->
+<section class="contact-cta">
+  <h2>Have Any Query?</h2>
+  <p>Connect with us to build smarter and sustainable solutions.</p>
+  <a href="contact.html">Contact Us</a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">
+    <img src="assets/images/zypli.png" alt="ZYPLI Logo" class="logo">
+    <h3>ZYPLI</h3>
+    <p>VoltKeeper Systems Pvt Ltd</p>
+    <p>India: Jaipur, Rajasthan</p>
+    <p>Netherlands: Eindhoven</p>
+    <div class="footer-social">
+      <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+    </div>
+  </div>
+  <div class="footer-right">
+    <h3>Quick Contact</h3>
+    <form class="footer-form">
+      <input type="text" placeholder="First Name" required>
+      <input type="text" placeholder="Last Name">
+      <input type="email" placeholder="Email" required>
+      <input type="tel" placeholder="Mobile No">
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</footer>
+
+<script>
+function animateServices() {
+  const rows = document.querySelectorAll(".service-row");
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    },
+    {
+      threshold: 0.2,
+    }
+  );
+
+  rows.forEach((row) => observer.observe(row));
+}
+  document.addEventListener("DOMContentLoaded", animateServices);
+  // document.addEventListener("DOMContentLoaded", startHeroSlider);
+</script>
+</body>
+</html>
